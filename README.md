@@ -3,7 +3,7 @@
 SignSpeak is an AI-powered application that bridges the communication gap for the deaf and hard of hearing community. It uses computer vision to translate American Sign Language (ASL) gestures into text and speech in real-time.
 
 ![SignSpeak Demo](https://placehold.co/600x400?text=SignSpeak+Demo+Placeholder) 
-*(Replace with actual screenshot)*
+**
 
 ## 🌟 Key Features
 
